@@ -1,0 +1,18 @@
+group_by,category,math score_count,math score_mean,math score_min,math score_max,reading score_count,reading score_mean,reading score_min,reading score_max,writing score_count,writing score_mean,writing score_min,writing score_max,average score_count,average score_mean,average score_min,average score_max
+gender,female,518,63.63,0,100,518,72.61,17,100,518,72.47,10,100,518,69.57,9.0,100.0
+gender,male,482,68.73,27,100,482,65.47,23,100,482,63.31,15,100,482,65.84,23.0,100.0
+test preparation course,completed,358,69.7,23,100,358,73.89,37,100,358,74.42,36,100,358,72.67,34.33,100.0
+test preparation course,none,642,64.08,0,100,642,66.53,17,100,642,64.5,10,100,642,65.04,9.0,100.0
+lunch,free/reduced,355,58.92,0,100,355,64.65,17,100,355,63.02,10,100,355,62.2,9.0,97.67
+lunch,standard,645,70.03,19,100,645,71.65,26,100,645,70.82,22,100,645,70.84,26.0,100.0
+race/ethnicity,group A,89,61.63,28,100,89,64.67,23,100,89,62.67,19,97,89,62.99,23.33,96.33
+race/ethnicity,group B,190,63.45,8,97,190,67.35,24,97,190,65.6,15,96,190,65.47,18.33,96.67
+race/ethnicity,group C,319,64.46,0,98,319,69.1,17,100,319,67.83,10,100,319,67.13,9.0,98.67
+race/ethnicity,group D,262,67.36,26,100,262,70.03,31,100,262,70.15,32,100,262,69.18,31.0,99.0
+race/ethnicity,group E,140,73.82,30,100,140,73.03,26,100,140,71.41,22,100,140,72.75,26.0,100.0
+parental level of education,high school,196,62.14,8,99,196,64.7,24,99,196,62.45,15,100,196,63.1,18.33,95.67
+parental level of education,some high school,179,63.5,0,97,179,66.94,17,100,179,64.89,10,100,179,65.11,9.0,99.0
+parental level of education,some college,226,67.13,19,100,226,69.46,23,100,226,68.84,19,99,226,68.48,23.33,99.0
+parental level of education,associate's degree,222,67.88,26,100,222,70.93,31,100,222,69.9,35,100,222,69.57,31.67,100.0
+parental level of education,bachelor's degree,118,69.39,29,100,118,73.0,41,100,118,73.38,38,100,118,71.92,39.0,100.0
+parental level of education,master's degree,59,69.75,40,95,59,75.37,42,100,59,75.68,46,100,59,73.6,44.67,97.67
